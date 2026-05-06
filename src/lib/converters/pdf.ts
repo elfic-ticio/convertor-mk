@@ -30,7 +30,7 @@ export async function convertPdfToMarkdown(file: File): Promise<string> {
       }
     });
 
-    const sortedY = Object.keys(lines).sort((a, b) => b - a);
+    const sortedY = Object.keys(lines).sort((a, b) => Number(b) - Number(a));
 
     let pageMarkdown = "";
 
