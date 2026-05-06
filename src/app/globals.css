@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: 222.2 84% 4.9%;
+  --background-start: 222.2 84% 4.9%;
+  --background-end: 198.2 89.7% 3.9%;
+  --primary: 239 84% 67%;
+  --primary-hover: 239 84% 57%;
+  --success: 142 76% 36%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground: 210 40% 98%;
+  }
+}
+
+body {
+  color: hsl(var(--foreground));
+  background: linear-gradient(
+      to bottom right,
+      hsl(222.2, 47.4%, 11.2%),
+      hsl(198.2, 86.9%, 4.1%)
+    )
+    fixed;
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-hover:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.12);
+  }
+
+  .gradient-text {
+    background: linear-gradient(to right, #818cf8, #c084fc, #f472b6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+}
+
+.markdown-preview h1 {
+  @apply text-3xl font-bold mb-4 mt-6;
+}
+
+.markdown-preview h2 {
+  @apply text-2xl font-bold mb-3 mt-5;
+}
+
+.markdown-preview h3 {
+  @apply text-xl font-semibold mb-2 mt-4;
+}
+
+.markdown-preview p {
+  @apply mb-4;
+}
+
+.markdown-preview ul, .markdown-preview ol {
+  @apply mb-4 pl-6;
+}
+
+.markdown-preview li {
+  @apply mb-1;
+}
+
+.markdown-preview code {
+  @apply bg-white/10 px-2 py-0.5 rounded text-sm font-mono;
+}
+
+.markdown-preview pre {
+  @apply bg-black/30 p-4 rounded-lg overflow-x-auto mb-4;
+}
+
+.markdown-preview table {
+  @apply w-full border-collapse mb-4;
+}
+
+.markdown-preview th, .markdown-preview td {
+  @apply border border-white/10 px-3 py-2 text-left;
+}
+
+.markdown-preview th {
+  @apply bg-white/5;
+}
+
+.markdown-preview hr {
+  @apply border-white/10 my-6;
+}
+
+.markdown-preview blockquote {
+  @apply border-l-4 border-primary pl-4 italic my-4 text-white/70;
+}
