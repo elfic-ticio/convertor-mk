@@ -62,53 +62,82 @@ body {
 }
 
 .markdown-preview h1 {
-  @apply text-3xl font-bold mb-4 mt-6;
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  margin-top: 1.5rem;
 }
 
 .markdown-preview h2 {
-  @apply text-2xl font-bold mb-3 mt-5;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  margin-top: 1.25rem;
 }
 
 .markdown-preview h3 {
-  @apply text-xl font-semibold mb-2 mt-4;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  margin-top: 1rem;
 }
 
 .markdown-preview p {
-  @apply mb-4;
+  margin-bottom: 1rem;
 }
 
-.markdown-preview ul, .markdown-preview ol {
-  @apply mb-4 pl-6;
+.markdown-preview ul,
+.markdown-preview ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
 }
 
 .markdown-preview li {
-  @apply mb-1;
+  margin-bottom: 0.25rem;
 }
 
 .markdown-preview code {
-  @apply bg-white/10 px-2 py-0.5 rounded text-sm font-mono;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-family: ui-monospace, monospace;
 }
 
 .markdown-preview pre {
-  @apply bg-black/30 p-4 rounded-lg overflow-x-auto mb-4;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin-bottom: 1rem;
 }
 
 .markdown-preview table {
-  @apply w-full border-collapse mb-4;
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
 }
 
-.markdown-preview th, .markdown-preview td {
-  @apply border border-white/10 px-3 py-2 text-left;
+.markdown-preview th,
+.markdown-preview td {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
 }
 
 .markdown-preview th {
-  @apply bg-white/5;
+  background: rgba(255, 255, 255, 0.05);
 }
 
 .markdown-preview hr {
-  @apply border-white/10 my-6;
+  border-color: rgba(255, 255, 255, 0.1);
+  margin: 1.5rem 0;
 }
 
 .markdown-preview blockquote {
-  @apply border-l-4 border-primary pl-4 italic my-4 text-white/70;
+  border-left: 4px solid rgb(79, 70, 229);
+  padding-left: 1rem;
+  font-style: italic;
+  margin: 1rem 0;
+  color: rgba(255, 255, 255, 0.7);
 }
