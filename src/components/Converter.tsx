@@ -1,15 +1,12 @@
 'use client';
 
 import { useState, useCallback } from 'react';
-import { useSession } from 'next-auth/react';
 import Dropzone from './Dropzone';
 import MarkdownPreview from './MarkdownPreview';
 import { convertToMarkdown, getFileType } from '@/lib/converters';
 import { Loader2 } from 'lucide-react';
-import { saveConversion } from '@/app/actions';
 
 export default function Converter() {
-  const { data: session } = useSession();
   const [markdown, setMarkdown] = useState('');
   const [fileName, setFileName] = useState('');
   const [isConverting, setIsConverting] = useState(false);
@@ -30,22 +27,13 @@ export default function Converter() {
     try {
       const result = await convertToMarkdown(file);
       setMarkdown(result);
-
-      if (session?.user?.id) {
-        await saveConversion({
-          fileName: file.name,
-          fileType,
-          fileSize: file.size,
-          markdown: result,
-        });
-      }
     } catch (err) {
       console.error('Conversion error:', err);
-      setError('Failed to convert file. Please make sure it\'s a valid file.');
+      setError("Failed to convert file. Please make sure it's a valid file.");
     } finally {
       setIsConverting(false);
     }
-  }, [session]);
+  }, []);
 
   const handleReset = () => {
     setMarkdown('');
@@ -70,7 +58,7 @@ export default function Converter() {
       {error && (
         <div className="glass rounded-2xl p-6 border-red-500/30 bg-red-500/10">
           <p className="text-red-400 text-center">{error}</p>
-          <button 
+          <button
             onClick={handleReset}
             className="mt-4 mx-auto block px-4 py-2 text-sm font-medium bg-white/10 hover:bg-white/20 rounded-lg transition-colors"
           >
