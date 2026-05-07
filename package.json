@@ -16,7 +16,7 @@
     "jszip": "^3.10.1",
     "lucide-react": "^0.460.0",
     "mammoth": "^1.8.0",
-    "next": "14.2.28",
+    "next": "^14.2.35",
     "next-auth": "^5.0.0-beta.25",
     "pdfjs-dist": "^4.9.155",
     "react": "^18.3.1",
@@ -27,15 +27,15 @@
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
-    "@types/node": "^20.17.6",
+    "@types/node": "20.19.39",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
-    "autoprefixer": "^10.4.20",
+    "autoprefixer": "^10.5.0",
     "eslint": "^8.57.1",
     "eslint-config-next": "14.2.25",
-    "postcss": "^8.4.49",
+    "postcss": "^8.5.14",
     "prisma": "^5.22.0",
-    "tailwindcss": "^3.4.16",
-    "typescript": "^5.7.2"
+    "tailwindcss": "^3.4.19",
+    "typescript": "5.9.3"
   }
 }

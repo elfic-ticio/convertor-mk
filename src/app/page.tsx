@@ -9,8 +9,8 @@ export default function Home() {
           <span className="gradient-text">Office to Markdown</span>
         </h1>
         <p className="text-xl text-white/60 max-w-2xl mx-auto">
-          Convert your PDF, Word, Excel, PowerPoint and CSV files to Markdown 
-          instantly and privately. 100% client-side processing.
+          Convert your documents and code files to Markdown instantly and privately.
+          PDF, Word, Excel, PowerPoint, CSV, HTML, JSON, and 30+ more formats. 100% client-side.
         </p>
       </div>
 
@@ -48,9 +48,12 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="mt-16 text-center">
+      <div className="mt-16 text-center space-y-1">
         <p className="text-white/40 text-sm">
-          Supports: PDF (.pdf) • Word (.docx) • Excel (.xlsx, .xls) • PowerPoint (.pptx) • CSV (.csv)
+          Supports: PDF • Word (.docx) • Excel (.xlsx) • PowerPoint (.pptx) • CSV
+        </p>
+        <p className="text-white/30 text-xs">
+          Also: TXT • Markdown • HTML • JSON • XML • YAML • Code (.py .js .ts .java .go .rs .cpp .cs .php .rb .swift .kt .sql .sh…)
         </p>
       </div>
     </div>
